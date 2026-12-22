@@ -397,7 +397,7 @@ Speedtest.prototype = {
       function() {
         if (isCurrentRun() && !run.ended) worker.postMessage("status");
       },
-      settings.time_refresh
+      this._settings.time_refresh
     );
     this.updater = run.updater;
     if (this._state == 2) {
